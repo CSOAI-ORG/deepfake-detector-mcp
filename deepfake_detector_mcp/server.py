@@ -3,7 +3,7 @@
 Deepfake Detector MCP Server - Analyze media for manipulation artifacts."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, hashlib, time, struct, re
 from collections import defaultdict

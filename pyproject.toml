@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "deepfake-detector-mcp"
-version = "1.0.15"
+version = "1.0.16"
 readme = "README.md"
 description = "AI-powered deepfake detector MCP server for agents. Supports detect deepfake, analyze audio authenticity, check image provenance. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-deepfake-detector-mcp = "server:main"
-deepfake_detector_mcp = "server:main"
+deepfake-detector-mcp = "deepfake_detector_mcp.server:main"
+deepfake_detector_mcp = "deepfake_detector_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["deepfake_detector_mcp"]
